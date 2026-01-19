@@ -1,4 +1,4 @@
-# ⚽ European Football Transfer Analysis (Excel)
+# ⚽ Football Transfer Analysis (Excel)
 
 ## 📌 Project Overview
 
